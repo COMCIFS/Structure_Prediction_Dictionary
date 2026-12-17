@@ -116,11 +116,11 @@ loop_
 ## New Features
 
 - Multiple data fields have been added to describe the output crystal properties. These can be classified into:
-    - Energy data fields related to variable compositions calculations.
-    - Per atom properties (forces, partial charges).
-    - Band structure, density of states and related propeties.
-    - Phonons.
-    - Magnetic, Mechanical and transport properties.
+  - Energy data fields related to variable compositions calculations.
+  - Per atom properties (forces, partial charges).
+  - Band structure, density of states and related propeties.
+  - Phonons.
+  - Magnetic, Mechanical and transport properties.
 
 ## Fixes
 
@@ -240,7 +240,7 @@ loop_
   Old version:
 
   | Group | Category   | Data Field         |
-              |-------|------------|--------------------|
+                |-------|------------|--------------------|
   | CSP   | Data Block | `class`            |
 
   New version:

@@ -246,7 +246,7 @@ loop_
   New version:
 
   | Group             | Data Field         |
-                |-------------------|--------------------|
+              |-------------------|--------------------|
   | `_csp_data_block` | `class`            |
 
 - "Definition", "Constraints" and "Examples" columns changed to improved clarity.
